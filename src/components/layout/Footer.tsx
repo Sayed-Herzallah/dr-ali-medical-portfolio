@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="footer-links-column">
-            <h4 className="footer-title">روابط سريعة</h4>
+            <p className="footer-title">روابط سريعة</p>
             <ul className="footer-links">
               <li><a href="#hero">الرئيسية</a></li>
               <li><a href="#about">نبذة عني</a></li>
@@ -34,12 +34,13 @@ export const Footer: React.FC = () => {
               <li><a href="#qualifications">المؤهلات</a></li>
               <li><a href="#articles">التوعية الطبية</a></li>
               <li><a href="#health-tips">نصائح صحية</a></li>
+              <li><a href="#faq">الأسئلة الشائعة</a></li>
               <li><a href="#contact">التواصل</a></li>
             </ul>
           </div>
 
           <div className="footer-contact-column">
-            <h4 className="footer-title">التواصل</h4>
+            <p className="footer-title">التواصل</p>
             <div className="footer-contact-item">
               <Phone size={18} />
               <a href={`tel:${doctorData.phone}`}>

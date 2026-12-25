@@ -21,7 +21,7 @@ export const About: React.FC = () => {
           <div className="about-visual">
             {doctorData.specialty.split('، ').map((field) => (
               <div className="about-stat-card" key={field}>
-                <h4>{field}</h4>
+                <h3>{field}</h3>
               </div>
             ))}
           </div>

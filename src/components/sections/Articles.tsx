@@ -14,7 +14,7 @@ export const Articles: React.FC = () => (
       <div className="articles-grid">
         {articles.map((article) => (
           <div key={article.id} className="article-card">
-            <h4>{article.title}</h4>
+            <h3>{article.title}</h3>
             <p>{article.excerpt}</p>
             <div className="article-meta">
               <span>{article.category}</span>

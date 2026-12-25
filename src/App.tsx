@@ -9,6 +9,7 @@ import { Conditions } from './components/sections/Conditions';
 import { Qualifications } from './components/sections/Qualifications';
 import { Articles } from './components/sections/Articles';
 import { HealthTips } from './components/sections/HealthTips';
+import { Faq } from './components/sections/Faq';
 import { SectionReveal } from './components/ui/SectionReveal';
 import { doctorData } from './data/doctorData';
 import { Phone } from 'lucide-react';
@@ -67,6 +68,7 @@ function App() {
       <SectionReveal delay={90}><Qualifications /></SectionReveal>
       <SectionReveal delay={90}><Articles /></SectionReveal>
       <SectionReveal delay={90}><HealthTips /></SectionReveal>
+      <SectionReveal delay={90}><Faq /></SectionReveal>
       <SectionReveal delay={70}><ContactInfo /></SectionReveal>
       <Footer />
       <FloatingWhatsApp />

@@ -8,3 +8,7 @@ coverage/
 .env.*
 !.env.example
 *.log
+
+# Generated files — never commit these
+.vite/
+src/**/*.js

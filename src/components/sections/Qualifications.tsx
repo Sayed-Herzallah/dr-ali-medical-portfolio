@@ -15,7 +15,7 @@ export const Qualifications: React.FC = () => {
           {qualifications.map((qual) => (
             <div key={qual.id} className="qualification-card">
               <GraduationCap size={20} className="text-medical-teal mb-3" />
-              <h4>{qual.degree}</h4>
+              <h3>{qual.degree}</h3>
             </div>
           ))}
         </div>

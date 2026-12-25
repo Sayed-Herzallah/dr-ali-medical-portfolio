@@ -11,7 +11,7 @@ export const Services: React.FC = () => (
       <div className="services-grid">
         {medicalFields.map((field) => (
           <div key={field} className="service-card">
-            <h4>{field}</h4>
+            <h3>{field}</h3>
           </div>
         ))}
       </div>

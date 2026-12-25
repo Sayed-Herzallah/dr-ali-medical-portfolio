@@ -12,7 +12,7 @@ export const Conditions: React.FC = () => (
         {conditions.map((condition) => (
           <div key={condition.id} className="condition-card">
             <span className="category">{condition.category}</span>
-            <h4>{condition.name}</h4>
+            <h3>{condition.name}</h3>
             <p>{condition.description}</p>
           </div>
         ))}

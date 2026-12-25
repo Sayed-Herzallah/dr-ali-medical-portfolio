@@ -49,15 +49,25 @@ export const Hero: React.FC = () => {
           <div className="hero-slider" onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}>
             {images.map((src, i) => (
               <div
-                key={i}
+                key={src}
                 className={`hero-slide ${i === currentIndex ? 'active' : ''}`}
-                style={{
-                  backgroundImage: `url('${src}')`,
-                  backgroundSize: 'cover',
-                  backgroundPosition: 'center 32%',
-                  backgroundRepeat: 'no-repeat',
-                }}
-              />
+                aria-hidden={i !== currentIndex}
+              >
+                <img
+                  src={src}
+                  alt={
+                    i === 0
+                      ? 'د. علي محمد علي – طبيب أمراض الباطنة العامة'
+                      : `د. علي محمد علي – صورة ${i + 1}`
+                  }
+                  width={960}
+                  height={1280}
+                  loading={i === 0 ? 'eager' : 'lazy'}
+                  fetchPriority={i === 0 ? 'high' : 'low'}
+                  decoding="async"
+                  style={{ objectPosition: 'center 32%' }}
+                />
+              </div>
             ))}
             <button
               className="hero-slider-nav prev"
