@@ -7,22 +7,23 @@ import {defineConfig, type Plugin} from 'vite';
  * المنظمة وsitemap.xml وrobots.txt.
  *
  * الأولوية:
- * 1. VITE_SITE_URL — اضبطه يدويًا عند استخدام نطاق خاص أو استضافة غير Vercel،
+ * 1. VITE_SITE_URL — اضبطه يدويًا عند استخدام نطاق خاص،
  *    مثال: VITE_SITE_URL=https://example.com
- * 2. VERCEL_PROJECT_PRODUCTION_URL — يضعه Vercel تلقائيًا وقت البناء،
- *    فيعمل SEO بالنطاق الصحيح بدون أي ضبط إضافي.
+ * 2. OFFICIAL_SITE_URL — النطاق الرسمي الحالي للموقع.
+ *
+ * ملحوظة: لا نعتمد على VERCEL_PROJECT_PRODUCTION_URL لأنه أشار سابقًا
+ * إلى نطاق قديم غير موجود (dr-ali-jade.vercel.app) بينما الموقع الحي
+ * على dr-medicine.vercel.app، فكانت canonical وsitemap تشيران لنطاق ميت.
  */
+// النطاق الرسمي الحالي للموقع. عند شراء نطاق خاص اضبط VITE_SITE_URL
+// في إعدادات Vercel (أو غيّر القيمة هنا) ثم أعد النشر.
+const OFFICIAL_SITE_URL = 'https://dr-medicine.vercel.app';
+
 function resolveSiteUrl(): string {
   const explicit = process.env.VITE_SITE_URL?.trim();
   if (explicit) return explicit.replace(/\/+$/, '');
 
-  const vercelProductionUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
-  if (vercelProductionUrl) {
-    const host = vercelProductionUrl.replace(/^https?:\/\//, '').replace(/\/+$/, '');
-    return `https://${host}`;
-  }
-
-  return '';
+  return OFFICIAL_SITE_URL;
 }
 
 const DOCTOR_IMAGES = [

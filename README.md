@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/React-19-blue?logo=react&style=for-the-badge" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&style=for-the-badge" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-8-purple?logo=vite&style=for-the-badge" alt="Vite" /> <img src="https://img.shields.io/badge/TailwindCSS-v4-blue?logo=tailwindcss&style=for-the-badge" alt="TailwindCSS" /> <img src="https://img.shields.io/badge/SEO-Optimized-green?logo=google&style=for-the-badge" alt="SEO" /> <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
 </div>
 
+🌐 **الموقع الحي:** [dr-medicine.vercel.app](https://dr-medicine.vercel.app)
+
 الموقع الرسمي لـ **د. علي محمد علي**، طبيب أمراض الباطنة العامة والغدد الصماء وأمراض السكر والجهاز الهضمي والكلى والدم. واجهة عربية كاملة باتجاه RTL تعرض التخصصات والمؤهلات والحالات الصحية ومحتوى التوعية الطبية، مع حجز واستفسار مباشر عبر الهاتف وواتساب، ومهيأة بالكامل لمحركات البحث للظهور في نتائج جوجل.
 
 This repository holds the official medical portfolio website for **Dr. Ali Mohamed Ali**, an internal medicine physician specializing in endocrinology & diabetes, gastroenterology, nephrology, and hematology. It is a fully Arabic RTL single-page website presenting his specialties, qualifications, health conditions, and medical awareness content, with direct phone/WhatsApp booking and complete SEO optimization for Google Search.
@@ -46,7 +48,7 @@ graph TD
 *   **Styling**: **TailwindCSS v4** with a custom medical design system (deep navy & medical teal).
 *   **Icons**: **Lucide React** icon set.
 *   **Deployment**: **Vercel** with automatic deployments from GitHub (`vercel.json` included).
-*   **SEO**: Build-time site URL resolution — canonical, Open Graph, structured data, sitemap, and robots are generated from `VITE_SITE_URL` or automatically from the Vercel production domain.
+*   **SEO**: Build-time site URL resolution — canonical, Open Graph, structured data, sitemap, and robots are generated for the official domain `dr-medicine.vercel.app`, overridable via `VITE_SITE_URL` when a custom domain is added.
 
 ---
 
