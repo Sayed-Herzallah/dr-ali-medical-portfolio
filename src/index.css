@@ -577,6 +577,7 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .service-card h3 { font-size: 17px; margin: 0; color: var(--deep-navy); }
 .service-card p { margin: 0; color: #4b5a6b; font-size: 14.5px; line-height: 1.7; }
+.service-card-link { color: var(--medical-teal); font-weight: 700; font-size: 14px; margin-top: auto; }
 /* Conditions */
 .conditions-grid {
   display: grid;
