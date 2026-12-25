@@ -1,65 +1,111 @@
-# موقع د. علي محمد علي — طبيب الباطنة العامة والغدد الصماء والسكر
+# Dr. Ali Mohamed Ali: Medical Portfolio & SEO-Optimized Clinic Website
 
-موقع عربي (RTL) مبني بـ React + TypeScript + Vite، مهيأ لمحركات البحث (SEO).
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:142B45,100:168C89&height=160&section=header&text=Dr.%20Ali%20Mohamed%20Ali&fontSize=40&fontColor=ffffff&fontFamily=Outfit" width="100%" />
+</div>
 
-## ما تم ضبطه في الكود
+<div align="center">
+  <img src="https://img.shields.io/badge/React-19-blue?logo=react&style=for-the-badge" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-5-blue?logo=typescript&style=for-the-badge" alt="TypeScript" /> <img src="https://img.shields.io/badge/Vite-8-purple?logo=vite&style=for-the-badge" alt="Vite" /> <img src="https://img.shields.io/badge/TailwindCSS-v4-blue?logo=tailwindcss&style=for-the-badge" alt="TailwindCSS" /> <img src="https://img.shields.io/badge/SEO-Optimized-green?logo=google&style=for-the-badge" alt="SEO" /> <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
+</div>
 
-- عنوان ووصف يستهدفان بحث الاسم والتخصصات: الباطنة العامة، الغدد الصماء والسكر، الجهاز الهضمي، الكلى، الدم.
-- `canonical` وOpen Graph وTwitter Card مع صورة الطبيب كصورة مشاركة.
-- بيانات منظمة JSON-LD: `Physician` + `WebSite` + `WebPage` + `FAQPage` (الأسئلة ظاهرة في قسم «الأسئلة الشائعة»).
-- `sitemap.xml` (مع صور الطبيب) و`robots.txt` يتولدان تلقائيًا وقت البناء.
-- عنوان الموقع يُؤخذ تلقائيًا على Vercel من `VERCEL_PROJECT_PRODUCTION_URL`، أو يدويًا من `VITE_SITE_URL` (انظر `.env.example`).
-- محتوى ثابت داخل `index.html` يظهر قبل تحميل React وللزوار بدون JavaScript ولمحركات البحث.
-- صور حقيقية بـ `alt` عربي بدل خلفيات CSS، وتسلسل عناوين سليم (H1 واحد ثم H2 ثم H3).
-- حذف ملفات زائدة كانت تضر: `public/index.html` المكرر، و`src/index.js` القديم، ومجلد `.vite`.
+الموقع الرسمي لـ **د. علي محمد علي**، طبيب أمراض الباطنة العامة والغدد الصماء وأمراض السكر والجهاز الهضمي والكلى والدم. واجهة عربية كاملة باتجاه RTL تعرض التخصصات والمؤهلات والحالات الصحية ومحتوى التوعية الطبية، مع حجز واستفسار مباشر عبر الهاتف وواتساب، ومهيأة بالكامل لمحركات البحث للظهور في نتائج جوجل.
 
-## خطوات النشر والظهور في جوجل (بالترتيب)
+This repository holds the official medical portfolio website for **Dr. Ali Mohamed Ali**, an internal medicine physician specializing in endocrinology & diabetes, gastroenterology, nephrology, and hematology. It is a fully Arabic RTL single-page website presenting his specialties, qualifications, health conditions, and medical awareness content, with direct phone/WhatsApp booking and complete SEO optimization for Google Search.
 
-### 1) ارفع الكود وانشره
-1. ارفع التعديلات إلى GitHub (`git add .` ثم `commit` ثم `push`).
-2. في [Vercel](https://vercel.com): **Add New → Project** واختر هذا المستودع، ثم **Deploy**. الإعدادات جاهزة في `vercel.json`.
-3. افتح رابط الموقع وتأكد أن الصفحة تعمل، ثم افتح `رابط-الموقع/sitemap.xml` و`رابط-الموقع/robots.txt` وتأكد أنهما يظهران.
+---
 
-### 2) نطاق خاص (مهم جدًا للثقة والترتيب)
-رابط `*.vercel.app` يعمل، لكن نطاقًا خاصًا مثل `dr-alimohamed.com` أفضل بكثير للاسم والثقة.
-بعد شراء النطاق: في Vercel اذهب إلى **Settings → Domains** وأضفه واتبع تعليمات DNS،
-واجعل النطاق الخاص هو الأساسي (Primary) حتى يحوّل Vercel إليه تلقائيًا.
-لا تحتاج تعديل الكود: عنوان الموقع في SEO يتحدث تلقائيًا مع النطاق الجديد.
+## 🧬 Visitor & Booking Flow
 
-### 3) Google Search Console (بدونه جوجل قد يتأخر أسابيع)
-1. ادخل [Google Search Console](https://search.google.com/search-console) بحساب جوجل.
-2. أضف الموقع كـ **URL prefix** برابطه الكامل.
-3. أثبت الملكية: أسهل طريقة ملف HTML — نزّل ملف `googleXXXX.html` وضعه في مجلد `public/` ثم أعد النشر واضغط **Verify**.
-   (أو طريقة DNS إذا كان عندك نطاق خاص.)
-4. من **Sitemaps** أضف: `sitemap.xml` واضغط **Submit**.
-5. من شريط البحث العلوي الصق رابط الصفحة الرئيسية، ثم **Request Indexing**.
+The website guides patients from Google Search to a booked consultation:
 
-### 4) ملف النشاط التجاري على جوجل (Google Business Profile)
-هذا أهم عامل للظهور في نتائج الخرائط و«دكتور باطنة قريب مني»:
-1. أنشئ ملفًا من [google.com/business](https://www.google.com/business) باسم «د. علي محمد علي» وفئة «طبيب باطنة» (Internist).
-2. ضع نفس رقم الهاتف الموجود في الموقع (01091094384)، وعنوان العيادة ومواعيد العمل، ورابط الموقع.
-3. أكمل التحقق (مكالمة/رسالة/فيديو حسب ما يعرضه جوجل)، وأضف صورًا حقيقية.
-4. اطلب من المرضى تقييمات صادقة بعد الزيارة، ورد عليها.
+```mermaid
+graph TD
+    Patient[Patient searches on Google] -->|Finds the website in search results| Site[Dr. Ali Mohamed Ali Website]
+    Site -->|Browses specialties & qualifications| Sections[Specialties, Conditions, Articles, FAQ]
+    Sections -->|Decides to book| Contact{Contact channel}
+    Contact -->|Phone call| Phone[Call 01091094384]
+    Contact -->|WhatsApp message| WhatsApp[WhatsApp 01152127004]
+```
 
-### 5) روابط وذكر الاسم في أماكن موثوقة
-- صفحة فيسبوك/إنستجرام للطبيب تربط بالموقع، ويربط الموقع بها.
-- أدلة أطباء مصرية موثوقة بنفس الاسم والهاتف والتخصص تمامًا.
-- لا تشترِ روابط ولا تنشر في مواقع سبام — هذا يضر أكثر مما ينفع في المجال الطبي.
+---
 
-### 6) محتوى مستمر
-صفحة واحدة لا تكفي للمنافسة على كل كلمات البحث. الخطوة التالية الأقوى:
-صفحات مستقلة لكل تخصص/حالة (السكر، الغدة الدرقية، ضغط الدم، الكلى...) ومقالات توعية
-مراجعة طبيًا، كل صفحة بعنوان ووصف خاصين وروابط داخلية بينها.
+## 🧬 Key Features
 
-## توقعات واقعية
+1.  **Full Arabic RTL Experience**: Native right-to-left layout with IBM Plex Sans Arabic typography and a clean medical design system.
+2.  **Specialties & Conditions Showcase**: Internal medicine, endocrinology & diabetes, gastroenterology, nephrology, and hematology, with educational cards for related health conditions.
+3.  **Medical Awareness Content**: Health articles and practical health tips written in simple Arabic for patients.
+4.  **Direct Booking Channels**: One-tap phone call and WhatsApp contact, including a floating WhatsApp button.
+5.  **FAQ Section**: Visible frequently asked questions matched with structured data for search engines.
+6.  **Complete SEO Optimization**: Keyword-targeted title and description, canonical URL, Open Graph/Twitter cards, `Physician` + `FAQPage` JSON-LD structured data, auto-generated `sitemap.xml` and `robots.txt`, static fallback content for crawlers, and semantic heading hierarchy.
 
-لا أحد يستطيع ضمان المركز الأول في جوجل. الهدف الواقعي:
-- المركز الأول عند البحث بالاسم «د. علي محمد علي» + التخصص أو المدينة — قابل للتحقيق خلال أسابيع بعد الفهرسة.
-- الظهور في نتائج «طبيب باطنة + المدينة» يحتاج عنوان عيادة وملف نشاط تجاري وتقييمات.
-- كلمات عامة مثل «دكتور باطنة» على مستوى مصر منافستها شرسة وتحتاج محتوى وروابط ووقتًا طويلًا.
+---
 
-## معلومات ناقصة ستقوّي الترتيب عند إضافتها
+## 🛠️ Technology Stack & Assets
 
-- مدينة وعنوان العيادة ومواعيد العمل (للبحث المحلي والخرائط).
-- روابط صفحات التواصل الاجتماعي الرسمية.
-- النطاق النهائي للموقع.
+*   **Framework**: **React 19** + **TypeScript** + **Vite 8** for fast builds and instant HMR.
+*   **Styling**: **TailwindCSS v4** with a custom medical design system (deep navy & medical teal).
+*   **Icons**: **Lucide React** icon set.
+*   **Deployment**: **Vercel** with automatic deployments from GitHub (`vercel.json` included).
+*   **SEO**: Build-time site URL resolution — canonical, Open Graph, structured data, sitemap, and robots are generated from `VITE_SITE_URL` or automatically from the Vercel production domain.
+
+---
+
+## 📂 Repository Module Layout
+
+```text
+dr-ali-medical-portfolio/
+├── public/
+│   ├── images/               # Doctor photos
+│   ├── favicon.svg           # Site icon
+│   └── site.webmanifest      # PWA manifest (Arabic RTL)
+├── src/
+│   ├── components/
+│   │   ├── layout/           # Navbar, Footer, FloatingWhatsApp
+│   │   ├── sections/         # Hero, About, Services, Conditions, Articles, FAQ...
+│   │   └── ui/               # Button, SectionReveal, WhatsAppIcon
+│   ├── data/
+│   │   └── doctorData.ts     # Approved doctor data shown on the site
+│   ├── App.tsx               # Page composition
+│   ├── index.css             # Design system & section styles
+│   └── main.tsx              # Render entry point
+├── index.html                # SEO meta tags, JSON-LD, static fallback content
+├── vite.config.ts            # Vite config + SEO sitemap/robots generator
+├── vercel.json               # Vercel deployment & caching headers
+├── .env.example              # Optional VITE_SITE_URL override
+└── README.md                 # System documentation
+```
+
+---
+
+## ⚡ Local Setup & Run
+
+```bash
+git clone https://github.com/Sayed-Herzallah/dr-ali-medical-portfolio.git
+cd dr-ali-medical-portfolio
+npm install
+npm run dev
+```
+
+The dev server runs on `http://localhost:3000`.
+
+```bash
+npm run build     # Production build into dist/
+npm run preview   # Preview the production build
+npm run lint      # TypeScript type check
+```
+
+---
+
+## 🚀 Deployment & Google Indexing
+
+1.  **Deploy on Vercel**: Import this repository in [Vercel](https://vercel.com) and click **Deploy** — configuration is ready in `vercel.json`, and every push to `main` redeploys automatically. A custom domain is strongly recommended over the `*.vercel.app` subdomain.
+2.  **Google Search Console**: Add the live website URL in [Google Search Console](https://search.google.com/search-console), verify ownership (HTML file method: place the `googleXXXX.html` file in `public/` and redeploy), submit `sitemap.xml` under **Sitemaps**, then use **Request Indexing** for the homepage.
+3.  **Google Business Profile**: Create a profile at [google.com/business](https://www.google.com/business) with the doctor's name, "Internist" category, the same phone number as the website, clinic address, working hours, and the website link — this is the key factor for Google Maps and local "doctor near me" results.
+
+> **Note:** No one can guarantee the #1 position on Google. The realistic target is ranking first for the doctor's name with his specialty/city, then appearing in local specialty searches through the Business Profile, patient reviews, and continuous medical content.
+
+---
+
+## 📄 License
+
+Licensed under the **MIT License**. The doctor's photos, name, and medical content belong to Dr. Ali Mohamed Ali and are not covered by the code license.
