@@ -26,11 +26,6 @@ function resolveSiteUrl(): string {
   return OFFICIAL_SITE_URL;
 }
 
-const DOCTOR_IMAGES = [
-  {loc: '/images/doctor-1.jpeg', title: 'د. علي محمد علي – طبيب أمراض الباطنة العامة'},
-  {loc: '/images/doctor-2.jpeg', title: 'د. علي محمد علي'},
-  {loc: '/images/doctor-3.jpeg', title: 'د. علي محمد علي'},
-];
 
 
 function seoPlugin(siteUrl: string): Plugin {
@@ -55,18 +50,13 @@ function seoPlugin(siteUrl: string): Plugin {
       if (!siteUrl) return;
 
       const lastmod = new Date().toISOString().slice(0, 10);
-      const images = DOCTOR_IMAGES.map(
-        (image) =>
-          `    <image:image>\n      <image:loc>${siteUrl}${image.loc}</image:loc>\n      <image:title>${image.title}</image:title>\n    </image:image>`,
-      ).join('\n');
       const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.sitemaps.org/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>${siteUrl}/</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-${images}
   </url>
 </urlset>
 `;
